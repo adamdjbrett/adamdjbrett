@@ -1,7 +1,8 @@
 ### Hi there 👋
 I ❤️ 🥍 🍊 & ☕ 
 - 🔭 I’m currently working on [doctrineofdiscovery.org](https://doctrineofdiscovery.org/) and [podcast.doctrineofdiscovery.org](https://podcast.doctrineofdiscovery.org/)
-- 🌱 I’m currently learning [Eleventy](https://11ty.dev/) and supporting 11ty via [open collective](https://opencollective.com/adamdjbrett)
+- 🎙️ I just collaborated on [Healing the Sacred Podcast](https://podcast.lakeback.org/)
+- 🌱 I’m currently learning [Eleventy](https://11ty.dev/)
 - 💬 Ask me about Religion and Science Fiction
 - 🐘 find me on Mastodon <a rel="me" href="https://hcommons.social/@adjb">@adjb</a>
 - ✔️  I am human <a rel="me" href="https://proven.lol/b5517b">proven.lol</a>
