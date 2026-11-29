@@ -12,11 +12,11 @@ I ❤️ 🥍 🍊 & ☕
 
 ## Latest Posts
 <!-- FEED:START -->
+- 2026-11-28: [Why I Use Germ Network: Private Messaging with Boundaries](https://www.adamdjbrett.com/blog/2026-11-28-why-i-use-germ-network/) - Adam DJ Brett
+- 2026-11-28: [Moving from LinkedIn to Sifa: A Portable Professional Profile](https://www.adamdjbrett.com/blog/2026-11-28-moving-from-linkedin-to-sifa/) - Adam DJ Brett
 - 2026-11-27: [Unincentivized Scholarship: Blogging, Podcasts, Digital Humanities, and Building for the Communities We Care About](https://www.adamdjbrett.com/blog/2026-11-27-beyond-the-incentives-building-for-our-communities/) - Adam DJ Brett
 - 2026-11-27: [Eleventy on Cloudflare Workers: One wrangler.jsonc and the Build Errors I Hit](https://www.adamdjbrett.com/blog/eleventy-cloudflare-workers-wrangler/) - Adam DJ Brett
 - 2026-11-24: [Getting Started with Integrating CMS's into #11ty and #BuildAwesome](https://www.adamdjbrett.com/blog/2026-11-24-getting-started-integrating-cms-11ty-build-awesome/) - Adam DJ Brett
-- 2026-11-24: [Turning a Journal Article into a Podcast](https://www.adamdjbrett.com/blog/2026-11-23-journal-article-podcast/) - Adam DJ Brett
-- 2026-11-21: [Brian Bennett interviews James McGrath about Real Intelligence](https://www.adamdjbrett.com/blog/2026-11-21-brian-bennett-james-mcgrath-real-intelligence/) - Adam DJ Brett
 <!-- FEED:END -->
 
 ## Referral Codes
