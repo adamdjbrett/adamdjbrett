@@ -16,7 +16,7 @@ I ❤️ 🥍 🍊 & ☕
 - 2026-11-28: [Moving from LinkedIn to Sifa: A Portable Professional Profile](https://www.adamdjbrett.com/blog/2026-11-28-moving-from-linkedin-to-sifa/) - Adam DJ Brett
 - 2026-11-27: [Unincentivized Scholarship: Blogging, Podcasts, Digital Humanities, and Building for the Communities We Care About](https://www.adamdjbrett.com/blog/2026-11-27-beyond-the-incentives-building-for-our-communities/) - Adam DJ Brett
 - 2026-11-27: [Eleventy on Cloudflare Workers: One wrangler.jsonc and the Build Errors I Hit](https://www.adamdjbrett.com/blog/eleventy-cloudflare-workers-wrangler/) - Adam DJ Brett
-- 2026-11-24: [Getting Started with Integrating CMS's into #11ty and #BuildAwesome](https://www.adamdjbrett.com/blog/2026-11-24-getting-started-integrating-cms-11ty-build-awesome/) - Adam DJ Brett
+- 2026-11-25: [Thank You, AAR and NABPR](https://www.adamdjbrett.com/blog/2026-11-24-thank-you-aar-nabpr/) - Adam DJ Brett
 <!-- FEED:END -->
 
 ## Referral Codes
