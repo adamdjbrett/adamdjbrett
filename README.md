@@ -12,11 +12,11 @@ I ❤️ 🥍 🍊 & ☕
 
 ## Latest Posts
 <!-- FEED:START -->
-- 2026-11-28: [Why I Use Germ Network: Private Messaging with Boundaries](https://www.adamdjbrett.com/blog/2026-11-28-why-i-use-germ-network/) - Adam DJ Brett
-- 2026-11-28: [Moving from LinkedIn to Sifa: A Portable Professional Profile](https://www.adamdjbrett.com/blog/2026-11-28-moving-from-linkedin-to-sifa/) - Adam DJ Brett
-- 2026-11-27: [Unincentivized Scholarship: Blogging, Podcasts, Digital Humanities, and Building for the Communities We Care About](https://www.adamdjbrett.com/blog/2026-11-27-beyond-the-incentives-building-for-our-communities/) - Adam DJ Brett
-- 2026-11-27: [Eleventy on Cloudflare Workers: One wrangler.jsonc and the Build Errors I Hit](https://www.adamdjbrett.com/blog/eleventy-cloudflare-workers-wrangler/) - Adam DJ Brett
-- 2026-11-25: [Thank You, AAR and NABPR](https://www.adamdjbrett.com/blog/2026-11-24-thank-you-aar-nabpr/) - Adam DJ Brett
+- 2026-11-28: [Why I Use Germ Network: Private Messaging with Boundaries](https://adamdjbrett.com/blog/2026-11-28-why-i-use-germ-network/) - Adam DJ Brett
+- 2026-11-28: [Moving from LinkedIn to Sifa: A Portable Professional Profile](https://adamdjbrett.com/blog/2026-11-28-moving-from-linkedin-to-sifa/) - Adam DJ Brett
+- 2026-11-27: [Unincentivized Scholarship: Blogging, Podcasts, Digital Humanities, and Building for the Communities We Care About](https://adamdjbrett.com/blog/2026-11-27-beyond-the-incentives-building-for-our-communities/) - Adam DJ Brett
+- 2026-11-27: [Eleventy on Cloudflare Workers: One wrangler.jsonc and the Build Errors I Hit](https://adamdjbrett.com/blog/eleventy-cloudflare-workers-wrangler/) - Adam DJ Brett
+- 2026-11-25: [Thank You, AAR and NABPR](https://adamdjbrett.com/blog/2026-11-24-thank-you-aar-nabpr/) - Adam DJ Brett
 <!-- FEED:END -->
 
 ## Referral Codes
